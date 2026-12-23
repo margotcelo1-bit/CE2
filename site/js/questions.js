@@ -157,7 +157,7 @@ export function chars(niveau, famille = 'melange') {
   } else {
     const a = [() => hasard(11, 60), () => hasard(20, 90), () => hasard(110, 890)][n]();
     const b = [() => hasard(2, 9), () => tirer([9, 11, 18, 19, 21, 29]), () => tirer([19, 29, 38, 99, 101, 50])][n]();
-    const moins = Math.random() < 0.5 && a >= b;
+    const moins = Math.random() < 0.5 && a > b;
     bon = moins ? a - b : a + b; calcul = `${a} ${moins ? '−' : '+'} ${b}`; aide = `${calcul} = ${nombre(bon)}`;
   }
   return { type: 'nombre', cle: calcul, consigne: 'Calcule de tête.', calcul, bonNombre: bon, bon: nombre(bon), aide, enonce: calcul };
