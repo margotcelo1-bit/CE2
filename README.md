@@ -2,7 +2,7 @@
 
 Huit jeux de français et de maths pour une classe de CE2, avec trois niveaux (vert, jaune, rouge).
 
-Le site : https://margotcelo1-bit.github.io/ce2/
+Le site : https://margotcelo1-bit.github.io/CE2/
 
 | Jeu | Travail |
 | --- | --- |
